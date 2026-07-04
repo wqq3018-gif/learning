@@ -43,6 +43,14 @@
 └── README.md
 ```
 
+## 前端启动
+
+```bash
+cd frontend
+pnpm install
+pnpm dev
+```
+
 ## 说明
 
 当前项目处于初始化阶段，后续会逐步补充前端、后端代码以及运行说明。
